@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            overflow: hidden;
+            background-image: url(images\ \(2\).jpg);
+            background-size: cover;
+            background-position: center;
+            color: rgb(229, 226, 239);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+
+        h2, ul, ol, p {
+            animation: fadeIn 2s ease-in-out forwards;
+        }
+
+        h5 {
+            border: solid 1px black;
+            border-radius: 80%;
+            padding: 10px;
+            background-color: blue;
+            color: white;
+            float: right;
+            position: relative;
+            bottom: 35px;
+            animation: fadeIn 3s ease-in-out forwards; /* Apply fade-in animation for the header */
+        }
+
+
+        @keyframes slideIn {
+            from {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        h2 {
+            animation: slideIn 1s ease-out forwards;
+        }
+
+        ul li, ol li {
+            animation: fadeIn 2s ease-in-out forwards;
+            animation-delay: 1s; /* Delays the animation */
+        }
+
+
+        @keyframes bounce {
+            0% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+        h5 {
+            animation: bounce 1s ease infinite;
+        }
+    </style>
+</head>
+<body>
+    <a href="ACCUEIL.html">
+        <h5>Accuiel</h5>
+    </a>
+
+    <h2>Nos objectifs:</h2>
+    <ul>
+        <li><u>Faciliter vos achats :</u> Avec des informations détaillées sur chaque produit, des comparatifs et des avis d'experts, nous vous permettons de prendre des décisions éclairées.</li>
+        <li><u>Offrir des solutions adaptées :</u> Nous proposons des recommandations personnalisées en fonction de votre utilisation (gaming, bureautique, création, etc.) et de votre budget.</li>
+        <li><u>Mettre à jour constamment notre contenu :</u> Nous restons à l'affût des dernières innovations pour vous offrir des conseils sur les nouveautés et tendances technologiques.</li>
+    </ul>
+
+    <h2>Comment interagir avec le site ?</h2>
+    L’interaction avec notre site est simple et fluide.
+    <ol>
+        <li><u>Explorer les catégories :</u> Nous avons structuré notre site en plusieurs sections claires (PC, accessoires, périphériques, etc.), vous permettant de trouver facilement ce que vous cherchez.</li>
+        <li><u>Lire les guides et articles :</u> Découvrez nos guides d'achat, comparatifs et tests détaillés pour bien choisir votre matériel.</li>
+        <li><u>Utiliser la barre de recherche :</u> Trouvez rapidement des produits ou des informations spécifiques en utilisant notre moteur de recherche.</li>
+        <li><u>Demander des conseils :</u> Si vous avez des questions, nos experts sont à votre disposition pour répondre à vos interrogations, vous orienter vers les bons produits ou résoudre vos problèmes techniques.</li>
+    </ol>
+
+    <h2>Nos services incluent :</h2>
+    <ul>
+        <li><u>Sélection personnalisée de produits :</u> Recevez des recommandations adaptées à votre usage, qu’il s’agisse de gaming, de bureautique ou de création.</li>
+        <li><u>Conseils d'experts :</u> Nos techniciens et spécialistes vous offrent des conseils pratiques pour optimiser vos achats et configurations.</li>
+        <li><u>Guides d'achat détaillés :</u> Comparez facilement les produits grâce à nos articles approfondis qui vous guident dans le choix du matériel idéal.</li>
+        <li><u>Assistance après-vente :</u> Si vous avez des questions après l'achat, notre équipe est prête à vous fournir des solutions techniques.</li>
+    </ul>
+
+
+</body>
+</html>
